@@ -1,0 +1,28 @@
+# robots.txt for PrivateCharterX
+# https://privatecharterx.com
+# Last updated: 2026-01-21
+
+User-agent: *
+
+# ========================================
+# ALLOW - Public pages and SEO files
+# ========================================
+Allow: /services
+Allow: /jets
+Allow: /helis
+Allow: /empty-legs
+Allow: /flight-bids
+Allow: /adventures
+Allow: /flights
+Allow: /partners
+Allow: /sitemap.xml
+
+# ========================================
+# DISALLOW - Everything else
+# ========================================
+Disallow: /
+
+# ========================================
+# Sitemap
+# ========================================
+Sitemap: https://privatecharterx.com/sitemap.xml

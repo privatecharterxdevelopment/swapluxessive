@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/macbookair/ecommerce-shop/**)",
+      "Read(//Users/macbookair/**)",
+      "Bash(ls -la /Users/macbookair/scam-report-blog/src/app/\\\\\\(blog\\\\\\)/)",
+      "Bash(npx tsx -e \":*)",
+      "Bash(open -a \"Visual Studio Code\" /Users/macbookair/autosalon-zuerich)"
+    ],
+    "additionalDirectories": [
+      "/Users/macbookair/scam-report-blog/src/app/api/posts",
+      "/Users/macbookair/scam-report-blog/src/components/admin",
+      "/Users/macbookair/scam-report-blog/src/app/admin/posts/new",
+      "/Users/macbookair/scam-report-blog"
+    ]
+  }
+}
